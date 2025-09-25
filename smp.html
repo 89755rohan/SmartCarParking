@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SMP</title>
+  <link rel="stylesheet" href="smp.css">
+  <script src="smp.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="container-1">            
+            <h1 class="header">Smart Parking Space</h1>
+        </div>
+        <div class="container-2">
+            <p class="showstatus" id='sensorStatus'>Loading...</p>
+            <div class="container-3">                
+                <button id="reserveButton1" class="reserved-button1" onclick="changeColorAndText1()">Reserve</button>
+                <!-- <span id="reservation-status">Not Reserved</span> -->
+                <button id='reserveButton1' onclick='reserveSpot1()'>Reserve</button>
+                <p id='timer1'></p>
+                           
+                <button id="reserveButton2" class="reserved-button2" onclick="changeColorAndText2()">Reserve</button>
+                
+                <button id='reserveButton2' onclick='reserveSpot2()'>Reserve</button>
+                <p id='timer2'></p>
+                           
+                <button id="reserveButton3" class="reserved-button3" onclick="changeColorAndText3()">Reserve</button>
+              
+                <button id='reserveButton3' onclick='reserveSpot3()'>Reserve</button>
+                <p id='timer3'></p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

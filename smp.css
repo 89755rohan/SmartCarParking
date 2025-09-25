@@ -1,0 +1,103 @@
+.body{
+    background-color: aliceblue;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+@media (min-width: 541px) {
+    
+    .container{
+        margin: 172px 492px 91px 471px; ;
+        border: 3px solid black;
+        border-radius: 10px;
+        background-color:yellow ;
+    }
+    .container .container-1{
+        background-color: rgb(255, 140, 0);
+        border: 0px solid black;
+        border-bottom: 3px solid black;
+        border-top-left-radius: 8px;
+        border-top-right-radius: 8px;
+        border-top: 0.5px solid black;
+        border-left: 0.4px solid black;
+        border-right: 0.4px solid black
+    }
+    .container .container-1 .header{
+        padding-left: 94px;
+    }
+    
+    .container-2{
+    display: flex;
+    }
+    .showstatus{
+        margin: 11px 89px 1px 90px;
+    }
+
+    .container-3{
+        border: 0px solid black;
+        border-left: 1px solid black;
+        padding: 17px 1px 1px 67px;
+    }
+}
+@media  (min-width: 400px){
+    .body{
+        background-color: blue;
+    }    
+    .container{
+    margin: 172px 37px 91px 52px; ;
+    border: 3px solid black;
+    border-radius: 10px;
+    background-color:yellow ;
+    }
+    .container .container-1{
+        background-color: rgb(17, 222, 222);
+        border: 0px solid black;
+        border-bottom: 3px solid black;
+        border-top-left-radius: 8px;
+        border-top-right-radius: 8px;
+        border-top: 0.5px solid black;
+        border-left: 0.4px solid black;
+        border-right: 0.4px solid black
+    }
+    .container .container-1 .header{
+        padding-left: 95px;
+        font-size: 5em;
+    }
+
+    .container-2{
+        display: flex;
+    }
+    .showstatus{
+        margin: 21px 107px 1px 108px;
+        font-size: 3em;
+    }
+
+    .container-3{
+        border: 0px solid black;
+        border-left: 3px solid black;
+        padding: 17px 52px 1px 67px;
+    }
+
+    .reserved-button1{
+        font-size: 2em;
+    }
+
+    #reserveButton1{
+        font-size: 2em;
+    }
+    .reserved-button2{
+        font-size: 2em;
+    }
+
+    #reserveButton2{
+        font-size: 2em;
+    }
+    .reserved-button3{
+        font-size: 2em;
+    }
+
+    #reserveButton3{
+        font-size: 2em;
+    }
+}
+
+
+
